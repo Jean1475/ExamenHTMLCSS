@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.inicio {
+    height: 100vh;
+    background-image: url("img1.jpg");
+    background-size: cover;
+    background-position: top;
+    position: relative;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.inicio__menu {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+}
+
+.inicio__menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.inicio__menu a {
+    color: #ffffffcc;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.inicio__menu a:hover {
+    color: white;
+}
+
+.inicio-text {
+    position: relative;
+}
+
+.inicio-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.inicio-text p {
+    opacity: 0.9;
+    font-size: 18px;
+}
+
+
+.seccion-media {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 10%;
+    align-items: center;
+}
+
+.seccion-media__texto {
+    flex: 1;
+    width: 35%;
+}
+
+.seccion-media img {
+    width: 450px;
+    border-radius: 6px;
+}
+
+.seccion-cielo {
+    height: 350px;
+    background-image: url("img3.jpg");
+    background-size: cover;
+    background-position: top;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 120px;
+}
+
+.seccion-cielo h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.seccion-final {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 80px 10%;
+}
+
+.seccion-final__caja {
+    text-align: left;
+}
+
+.seccion-final__caja h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.seccion-final__caja p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
